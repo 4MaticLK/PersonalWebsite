@@ -1,25 +1,25 @@
 ticker,name,shares,cost_basis,current_price,market_value,weight_pct,sector
-BND,Vanguard Total Bond Market ETF,138.14063,72.39,71.47,9873.6,10.96,Fixed Income
-VOO,Vanguard S&P 500 ETF,15.41264,712.91,639.35,9854.15,10.93,US Equity
-VEA,Vanguard FTSE Developed Markets ETF,121.7862,73.89,64.76,7887.48,8.75,International
-GOVT,iShares U.S. Treasury Bond ETF,289.16906,22.48,22.31,6449.92,7.16,Fixed Income
-USMV,iShares MSCI USA Min Vol Factor ETF,54.38544,101.13,98.73,5369.47,5.96,US Equity
-AXP,American Express,14.61028,341.78,294.73,4306.09,4.78,Financials
-JPM,JPMorgan Chase,13.7893,362.32,290.64,4007.72,4.45,Financials
-VWO,Vanguard FTSE Emerging Markets ETF,74.79282,60.16,52.05,3893.05,4.32,International
-NOC,Northrop Grumman,6.8341,585.42,569.16,3889.66,4.32,Industrials
-C,Citigroup,35.90664,138.52,105.17,3776.3,4.19,Financials
-GLD,SPDR Gold Shares,9.95421,401.84,337.98,3364.32,3.73,Commodities
-LLY,Eli Lilly,2.01218,1179.73,1358.77,2734.09,3.03,Healthcare
-UNH,UnitedHealth Group,7.46807,401.78,339.16,2532.87,2.81,Healthcare
-VTIP,Vanguard Short-Term TIPS ETF,50.24116,49.76,48.72,2447.5,2.72,Fixed Income
-VOX,Vanguard Communication Services ETF,13.21213,189.22,183.76,2427.86,2.69,Communication Services
-PG,Procter & Gamble,13.78792,144.49,172.29,2375.45,2.64,Consumer Staples
-PLD,Prologis,17.72672,141.03,129.31,2292.24,2.54,Real Estate
-PHO,Invesco Water Resources ETF,27.78936,71.96,74.36,2066.42,2.29,Thematic
-CGW,Invesco S&P Global Water ETF,30.58572,65.39,64.12,1961.01,2.18,Thematic
-TSM,Taiwan Semiconductor,5.87959,425.26,319.86,1880.67,2.09,International
-NEE,NextEra Energy,23.29645,85.86,79.91,1861.62,2.07,Utilities
-NVDA,NVIDIA,15.29022,206.38,121.07,1851.19,2.05,Technology
-QQQ,Invesco QQQ Trust,2.73654,730.8,633.3,1733.06,1.92,US Equity
-CEG,Constellation Energy,5.30114,282.84,243.68,1291.78,1.43,Utilities
+BND,Vanguard Total Bond Market ETF,138.14063,72.39,71.55,9883.96,11.01,Fixed Income
+VOO,Vanguard S&P 500 ETF,15.41264,712.91,638,9833.26,10.96,US Equity
+VEA,Vanguard FTSE Developed Markets ETF,121.7862,73.89,64.44,7847.9,8.74,International
+GOVT,iShares U.S. Treasury Bond ETF,289.16906,22.48,22.33,6457.15,7.19,Fixed Income
+USMV,iShares MSCI USA Min Vol Factor ETF,54.38544,101.13,97.95,5327.05,5.94,US Equity
+AXP,American Express,14.61028,341.78,292,4266.2,4.75,Financials
+JPM,JPMorgan Chase,13.7893,362.32,291.98,4026.2,4.49,Financials
+VWO,Vanguard FTSE Emerging Markets ETF,74.79282,60.16,51.87,3879.5,4.32,International
+NOC,Northrop Grumman,6.8341,585.42,558.41,3816.23,4.25,Industrials
+C,Citigroup,35.90664,138.52,104.29,3744.7,4.17,Financials
+GLD,SPDR Gold Shares,9.95421,401.84,334.92,3333.86,3.71,Commodities
+LLY,Eli Lilly,2.01218,1179.73,1348.83,2714.09,3.02,Healthcare
+UNH,UnitedHealth Group,7.46807,401.78,338.22,2525.85,2.81,Healthcare
+VTIP,Vanguard Short-Term TIPS ETF,50.24116,49.76,48.7,2446.74,2.73,Fixed Income
+VOX,Vanguard Communication Services ETF,13.21213,189.22,182.46,2410.69,2.69,Communication Services
+PG,Procter & Gamble,13.78792,144.49,172.2,2374.28,2.65,Consumer Staples
+PLD,Prologis,17.72672,141.03,126.8,2247.75,2.5,Real Estate
+PHO,Invesco Water Resources ETF,27.78936,71.96,73.58,2044.74,2.28,Thematic
+CGW,Invesco S&P Global Water ETF,30.58572,65.39,63.36,1937.91,2.16,Thematic
+TSM,Taiwan Semiconductor,5.87959,425.26,324.03,1905.15,2.12,International
+NVDA,NVIDIA,15.29022,206.38,121.38,1855.9,2.07,Technology
+NEE,NextEra Energy,23.29645,85.86,79.27,1846.71,2.06,Utilities
+QQQ,Invesco QQQ Trust,2.73654,730.8,634.31,1735.81,1.93,US Equity
+CEG,Constellation Energy,5.30114,282.84,242.28,1284.36,1.43,Utilities
